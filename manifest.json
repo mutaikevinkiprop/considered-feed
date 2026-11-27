@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "published_at": "2026-11-27T04:30:00Z",
+  "current_edition_id": "edition-2026-11-27",
+  "editions": [
+    {
+      "id": "edition-2026-11-27",
+      "path": "editions/2026-11-27.json",
+      "revision": 1
+    }
+  ],
+  "withdrawn_story_ids": []
+}

@@ -1,0 +1,254 @@
+{
+  "schema_version": 1,
+  "id": "edition-2026-11-27",
+  "edition_date": "2026-11-27",
+  "published_at": "2026-11-27T04:30:00Z",
+  "revision": 1,
+  "is_sample": false,
+  "stories": [
+    {
+      "id": "kenya-odhiambo-verdict",
+      "revision": 1,
+      "position": 0,
+      "headline": "Court convicts two wildlife officers over missing Nakuru fisherman",
+      "takeaway": "A Nakuru court found two Kenya Wildlife Service officers guilty of abducting Brian Odhiambo, who disappeared in January 2025. Four colleagues were acquitted.",
+      "region": "Kenya",
+      "topic": "Society",
+      "status": "Published",
+      "first_published_at": "2026-11-26T02:06:00Z",
+      "last_updated_at": "2026-11-26T12:00:00Z",
+      "what_happened": "Nakuru Senior Principal Magistrate Kipkurui Kibelion convicted Senior Sergeant Francis Wachira, the operation commander, and driver Abdirahman Ali Sudi of abducting fisherman Brian Odhiambo with intent to confine him. Four other officers were acquitted: Alexander Lorogoi, Isaac Ochieng, Michael Wabukala and Evans Kimaiyo.\n\nOdhiambo disappeared on 18 January 2025 after officers arrested him in the Manyani area of Nakuru Town East, near Lake Nakuru. He has never been found. The magistrate found that the conduct of Wachira and Sudi was inconsistent with the requirements of their mandates, although all six officers took part in the operation. The case returns to court on 2 December for mitigation and sentencing directions.",
+      "why_it_matters": "The verdict is a rare accountability finding against state agents in an enforced disappearance. It does not answer what happened to Odhiambo, and the sentencing and any appeal will shape how far the case is seen to deliver justice. Families in similar cases often wait years for a court to establish even a limited account of an arrest.",
+      "open_questions": [
+        "What sentence will the court impose on the two convicted officers?",
+        "Will either side appeal the convictions or the acquittals?",
+        "Will any later proceeding establish what happened to Odhiambo after his arrest?"
+      ],
+      "perspectives": [
+        {
+          "id": "odhiambo-court",
+          "text": "The magistrate found that the operation commander and the driver acted inconsistently with their mandates, while the four other officers were acquitted.",
+          "source_ids": ["odhiambo-nation", "odhiambo-citizen"]
+        },
+        {
+          "id": "odhiambo-defence",
+          "text": "The driver told the court that the man in his custody had asked to relieve himself and then escaped into a nearby forest. The court convicted him anyway.",
+          "source_ids": ["odhiambo-citizen"]
+        }
+      ],
+      "sources": [
+        {
+          "id": "odhiambo-nation",
+          "canonical_url": "https://nation.africa/kenya/counties/nakuru/justice-for-brian-odhiambo-two-kws-officers-convicted-four-freed-5685404",
+          "publisher": "Daily Nation",
+          "reporting_origin_id": "nation-africa-desk",
+          "role": "reporting",
+          "published_at": "2026-11-26T09:00:00Z"
+        },
+        {
+          "id": "odhiambo-citizen",
+          "canonical_url": "https://citizen.digital/article/two-kws-officers-found-guilty-over-disappearance-of-fisherman-brian-odhiambo-n394603",
+          "publisher": "Citizen Digital",
+          "reporting_origin_id": "citizen-digital-desk",
+          "role": "reporting",
+          "published_at": "2026-11-26T02:06:00Z"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "cop31-no-deal",
+      "revision": 1,
+      "position": 1,
+      "headline": "COP31 ends without a deal as fossil-fuel wording splits talks",
+      "takeaway": "Nearly 200 countries left Antalya without a cover decision after oil-producing states resisted fossil-fuel language, leaving African adaptation finance unresolved.",
+      "region": "Africa",
+      "topic": "Climate",
+      "status": "Published",
+      "first_published_at": "2026-11-22T18:00:00Z",
+      "last_updated_at": "2026-11-23T10:00:00Z",
+      "what_happened": "The COP31 summit in Antalya, Turkey, ended on 22 November without a final joint declaration after talks ran past their scheduled close. Summit president Murat Kurum told a closing plenary that the decisions had not been adopted. The final draft omitted any mention of fossil fuels, and an earlier draft had already dropped a proposed annual adaptation-finance target of 120 billion dollars.\n\nEuropean governments, small island states and campaigners criticised the omission. Russia said it could not agree to any formulation on fossil fuels, warning of price shocks and energy poverty; Saudi Arabia, speaking for the Arab Group, said all solutions should remain on the table. The chair of the African Group of Negotiators, Antwi-Boasiako Amoah, said the presidency had not shown respect to the group's 54 countries. UN Secretary-General Antonio Guterres said he was deeply disappointed.\n\nAfrican negotiators had pressed for adaptation finance, a replenished Green Climate Fund and a mechanism to turn proposals into funded projects. The UN Economic Commission for Africa estimates the continent received about 52 billion dollars in climate finance in 2022, against an annual need of about 190 billion dollars, much of it needed as grants rather than loans. COP32 is due to be held in Ethiopia in November 2027.",
+      "why_it_matters": "The failure leaves no new collective signal on adaptation finance at a time when African governments are borrowing at high cost to recover from floods, droughts and heat. It also shifts the next test to COP32 in Ethiopia, where African negotiators will need to convert the Antalya impasse into a finance and implementation agenda.",
+      "open_questions": [
+        "Can adaptation finance advance through other channels before COP32?",
+        "What strategy will the African Group adopt for the Ethiopia summit?",
+        "Will oil-producing states accept any fossil-fuel language in a future cover decision?"
+      ],
+      "perspectives": [
+        {
+          "id": "cop31-africa",
+          "text": "The African Group chair said the COP presidency had not shown respect to a group of 54 countries, criticising how the final negotiations were handled.",
+          "source_ids": ["cop31-dw-live"]
+        },
+        {
+          "id": "cop31-eu",
+          "text": "The European Union said it would not endorse a cover decision that did not mention fossil fuels or that risked greenwashing them.",
+          "source_ids": ["cop31-dw-live"]
+        },
+        {
+          "id": "cop31-producers",
+          "text": "Russia said it could not agree to any fossil-fuel formulation, warning of deficit, price shocks and a switch to dirtier fuel; Saudi Arabia said climate policy should keep all solutions on the table.",
+          "source_ids": ["cop31-dw-live"]
+        }
+      ],
+      "sources": [
+        {
+          "id": "cop31-dw-live",
+          "canonical_url": "https://www.dw.com/en/cop31-climate-deal-not-adopted-summit-president-says/live-79999516",
+          "publisher": "Deutsche Welle",
+          "reporting_origin_id": "dw-climate-desk",
+          "role": "reporting",
+          "published_at": "2026-11-23T18:00:00Z"
+        },
+        {
+          "id": "cop31-dw-finance",
+          "canonical_url": "https://www.dw.com/en/africa-at-cop31-will-climate-cash-finally-flow/a-80002269",
+          "publisher": "Deutsche Welle",
+          "reporting_origin_id": "dw-africa-desk",
+          "role": "reporting",
+          "published_at": "2026-11-20T10:00:00Z"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "afdb-growth-forecast",
+      "revision": 1,
+      "position": 2,
+      "headline": "African Development Bank nudges 2026 growth forecast up to 4.6%",
+      "takeaway": "The AfDB raised its 2026 continental growth forecast by 0.4 percentage points, citing better terms of trade for energy exporters, but climate and conflict risks remain.",
+      "region": "Africa",
+      "topic": "Business",
+      "status": "Published",
+      "first_published_at": "2026-11-13T09:00:00Z",
+      "last_updated_at": "2026-11-16T09:00:00Z",
+      "what_happened": "The African Development Bank's November 2026 Macroeconomic Performance and Outlook projects average continental growth of 4.6% in 2026 and 4.5% in 2027, compared with 4.5% in 2025. The 2026 figure is 0.4 percentage points higher than the bank's May forecast.\n\nThe revision reflects favourable terms of trade for energy exporters and measures adopted by energy importers to cushion the effects of higher energy prices. East Africa and North Africa each received an upward revision of 0.7 percentage points, while Southern Africa was revised up by 0.6 points.\n\nThe bank also flags three forces with uneven country effects: the Middle East conflict, which has raised commodity prices; technology-led global growth that has yielded limited gains in Africa; and rising climate risks that threaten agriculture and food security.",
+      "why_it_matters": "A higher headline forecast is not the same as broad-based improvement. Commodity exporters capture much of the gain, while importers and climate-exposed economies still face fiscal pressure. For East Africa, the upgrade offers modest breathing room, but the quality of growth and its translation into jobs will depend on investment and weather outcomes.",
+      "open_questions": [
+        "Will commodity windfalls be saved, taxed or spent?",
+        "How much of the upgrade survives a worse climate or conflict shock?",
+        "Will faster growth translate into formal jobs and lower borrowing costs?"
+      ],
+      "perspectives": [
+        {
+          "id": "afdb-exporters",
+          "text": "The bank attributes the upgrade to better terms of trade for energy exporters and to measures energy importers took to soften the price shock.",
+          "source_ids": ["afdb-meo"]
+        },
+        {
+          "id": "afdb-climate",
+          "text": "The outlook warns that rising climate risks continue to threaten agriculture and food security across the continent.",
+          "source_ids": ["afdb-meo"]
+        }
+      ],
+      "sources": [
+        {
+          "id": "afdb-meo",
+          "canonical_url": "https://www.afdb.org/en/documents/africas-macroeconomic-performance-outlook-november-98553",
+          "publisher": "African Development Bank",
+          "reporting_origin_id": "afdb-research-desk",
+          "role": "data",
+          "published_at": "2026-11-13T09:00:00Z"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "new-zealand-election-deadlock",
+      "revision": 1,
+      "position": 3,
+      "headline": "New Zealand's ruling coalition loses majority in final election count",
+      "takeaway": "Final results left Prime Minister Christopher Luxon's coalition one seat short, making the centrist Opportunity party the likely kingmaker and raising the prospect of another election.",
+      "region": "Global",
+      "topic": "Politics",
+      "status": "Published",
+      "first_published_at": "2026-11-27T01:02:00Z",
+      "last_updated_at": "2026-11-27T04:00:00Z",
+      "what_happened": "New Zealand's final election count, published on 27 November, showed the centre-right National Party losing two seats after about 400,000 special votes were counted. Luxon's coalition with New Zealand First and ACT holds 65 seats in the 130-seat Parliament, one short of a majority.\n\nThe Labour-led opposition bloc won 58 seats. The centrist Opportunity party, a new entrant, won seven seats and is now positioned to decide the next government. Luxon has run a caretaker government since the 7 November election. If he cannot reach a deal with Opportunity leader Qiulae Wong, New Zealand could return to the polls.\n\nFinal turnout was 77.2% of enrolled voters, down from 78.2% in 2023. The result can still be challenged through recounts, which are due within three working days.",
+      "why_it_matters": "A seven-seat newcomer now has outsized leverage over the formation of a government, and the uncertainty delays policy decisions on living costs and the economy. The result also shows how special votes can overturn an election-night majority, a reminder that early counts are not final counts.",
+      "open_questions": [
+        "What conditions will Opportunity set for supporting a government?",
+        "Can Luxon reach a deal, or will New Zealand hold another election?",
+        "Could recounts change the one-seat margin?"
+      ],
+      "perspectives": [
+        {
+          "id": "nz-opportunity",
+          "text": "Opportunity's seven seats make it the decider; even with its support, the centre-left bloc would not have the numbers to govern.",
+          "source_ids": ["nz-ap", "nz-rnz"]
+        },
+        {
+          "id": "nz-luxon",
+          "text": "Luxon says he has a mandate to form the next government and has been running a caretaker administration since election day.",
+          "source_ids": ["nz-ap"]
+        }
+      ],
+      "sources": [
+        {
+          "id": "nz-ap",
+          "canonical_url": "https://apnews.com/article/new-zealand-election-results-a19a838d8256a0762703ff0572aca3e6",
+          "publisher": "Associated Press",
+          "reporting_origin_id": "ap-asia-pacific-desk",
+          "role": "reporting",
+          "published_at": "2026-11-27T06:00:00Z"
+        },
+        {
+          "id": "nz-rnz",
+          "canonical_url": "https://www.rnz.co.nz/news/politics_election-2026/2820329/election-2026-final-results-coalition-loses-majority-another-election-possible",
+          "publisher": "RNZ",
+          "reporting_origin_id": "rnz-political-desk",
+          "role": "reporting",
+          "published_at": "2026-11-27T01:00:00Z"
+        }
+      ],
+      "updates": []
+    },
+    {
+      "id": "us-china-ai-chip-licences",
+      "revision": 1,
+      "position": 4,
+      "headline": "US approved nearly 900,000 AI chip shipments to China, House panel says",
+      "takeaway": "A House committee disclosed approvals for Nvidia and AMD AI chips to Chinese firms, including companies on a US defence list, intensifying debate over export controls.",
+      "region": "Global",
+      "topic": "Technology",
+      "status": "Published",
+      "first_published_at": "2026-11-19T22:00:00Z",
+      "last_updated_at": "2026-11-20T00:37:00Z",
+      "what_happened": "The US House Foreign Affairs Committee released Commerce Department licensing data showing that the Trump administration approved 879,000 shipments of advanced AI chips to Chinese companies between December 2025 and May 2026. Companies had requested permission for more than 3.4 million chips during the period.\n\nThe approvals included 75,000 chips for Alibaba, 150,000 for Tencent, 43,000 for Baidu and 4,000 for BYD, all of which the committee said are on a Pentagon list of alleged Chinese military-backed companies. The chips included Nvidia's H200 and AMD's MI325X. It was not immediately clear how many approved licences resulted in actual shipments.\n\nNvidia said the approvals were subject to strict conditions and limited volumes, and that it had since stopped shipping H200s to China. AMD said it complies with US export-control law. The Commerce Department said its approach is based on a January 2026 rule that imposes additional national-security requirements on licence applicants.",
+      "why_it_matters": "Export controls are one of Washington's main tools in the US-China technology rivalry, and the disclosure raises questions about how rigorously they are enforced. The figures also matter commercially: China is a large market for AI chips, and any tightening would affect Nvidia, AMD and the wider AI supply chain.",
+      "open_questions": [
+        "How many of the approved licences led to actual deliveries?",
+        "Will Congress tighten the licensing rules or impose new conditions?",
+        "How will Beijing respond to the disclosure?"
+      ],
+      "perspectives": [
+        {
+          "id": "chips-critic",
+          "text": "Former US official Chris McGuire said it was astonishing that more than 30% of the AI chips sent to China went to companies on a US defence list, and questioned whether Commerce conducted a serious national-security review.",
+          "source_ids": ["chips-reuters"]
+        },
+        {
+          "id": "chips-nvidia",
+          "text": "Nvidia said the approvals came with strict conditions and limited volumes, and that it has since stopped shipping H200 chips to China.",
+          "source_ids": ["chips-reuters"]
+        },
+        {
+          "id": "chips-commerce",
+          "text": "The Commerce Department said its approach follows a January 2026 rule that adds national-security requirements before licences are considered case by case.",
+          "source_ids": ["chips-reuters"]
+        }
+      ],
+      "sources": [
+        {
+          "id": "chips-reuters",
+          "canonical_url": "https://www.yahoo.com/news/politics/articles/license-information-ai-chips-sent-201033356.html",
+          "publisher": "Reuters (via Yahoo News)",
+          "reporting_origin_id": "reuters-washington-desk",
+          "role": "reporting",
+          "published_at": "2026-11-20T00:37:00Z"
+        }
+      ],
+      "updates": []
+    }
+  ]
+}
